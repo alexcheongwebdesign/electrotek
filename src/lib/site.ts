@@ -12,10 +12,10 @@ export const NOINDEX = true;
  */
 export const WEB3FORMS_KEY = "";
 
-/** While true, every page outside OPEN_PAGES (and the pages under them) shows "Web Coding In Progress". Set to false to open them all. */
+/** While true, every page not listed in OPEN_PAGES shows "Web Coding In Progress". Set to false to open them all. */
 export const IN_PROGRESS = true;
-const OPEN_PAGES = ["/equipment-connectivity", "/software-development-kits"];
-export const isOpen = (path: string) => !IN_PROGRESS || path === "/" || OPEN_PAGES.some(p => path === p || path.startsWith(`${p}/`));
+const OPEN_PAGES = ["/", "/equipment-connectivity", "/software-development-kits"];
+export const isOpen = (path: string) => !IN_PROGRESS || OPEN_PAGES.includes(path.replace(/(.)\/$/, "$1"));
 
 export const EMAIL = "info@electrotek.io";
 export const PHONE = "+65 6569 0178";
