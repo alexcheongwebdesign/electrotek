@@ -1,0 +1,62 @@
+Electrotek website · third-party notices for adapted code
+
+Adapted (ported to local CSS/React, no runtime dependency):
+- Magic UI Interactive Hover Button · https://magicui.design/docs/components/interactive-hover-button
+  Source: https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/interactive-hover-button.tsx
+  Used as .et-magic (src/components/site/Adapters.tsx, src/styles.css), Home "Explore capabilities".
+- Magic UI Animated Beam · https://magicui.design/docs/components/animated-beam
+  Source: https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/animated-beam.tsx (checked 21 Dec 2026)
+  Path and gradient logic ported without the "motion" package, single run on request (src/components/site/Beam.tsx).
+- Uiverse · vinodjangid07 · dangerous-pug-9 (arrow) · https://uiverse.io/vinodjangid07/dangerous-pug-9 · used as .et-dart
+- Uiverse · cssbuttons-io · massive-mayfly-74 (expanding circle) · https://uiverse.io/cssbuttons-io/massive-mayfly-74 · used as .et-sweep
+
+Magic UI - MIT License
+Copyright (c) Magic UI
+
+Uiverse - MIT License
+Copyright (c) 2023 Uiverse.io
+Copyright 2026 cssbuttons-io (cssbuttons.io); Copyright 2026 vinodjangid07 (Vinod Jangid)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Photographs and video (not covered by the licences above; cropped, resized and compressed locally)
+Pexels licence, https://www.pexels.com/license/ - each name is a set of files in public/images/r/
+- board-lanes, board-lanes-sm · https://www.pexels.com/photo/production-line-of-computer-elements-5554948/
+- bench-instrument, bench-scope · https://www.pexels.com/photo/a-digital-oscilloscope-on-a-table-with-a-keyboard-18471567/
+- status-light · https://www.pexels.com/photo/close-up-of-modern-industrial-machinery-in-factory-33427061/
+- marked-part, soft-marking · https://www.pexels.com/photo/close-up-of-computer-circuit-board-and-components-31995010/
+- processor-board, g1-processor, g1-parts, g1-left · https://www.pexels.com/photo/green-and-black-circuit-board-3665442/
+- board-rack · https://www.pexels.com/photo/silver-and-blue-circuit-board-5554949/
+- material-line, material-line-wide · https://www.pexels.com/photo/industrial-manufacturing-assembly-line-equipment-34221993/
+- open-machine, machine-wide, terminal-blocks · https://www.pexels.com/photo/a-machine-with-wires-and-electronics-on-it-18471551/
+- cabinet-check, cabinet-doors · https://www.pexels.com/photo/technician-inspecting-industrial-control-room-30226733/
+  Maker names, company logos and readable text on some screens, tools and clothing were removed or softened. These stock pictures do not show Electrotek products.
+Mixkit Stock Video Free License, https://mixkit.co/license/ - each name is public/media/<name>-lg.mp4, <name>-sm.mp4 and its poster
+- board-pan · https://mixkit.co/free-stock-video/microchips-on-a-motherboard-1139/
+- machine-cycle · https://mixkit.co/free-stock-video/industrial-machine-working-2230/
+- board-close · https://mixkit.co/free-stock-video/circuit-board-2381/
+- developer-desk-clip · https://mixkit.co/free-stock-video/programmer-working-with-codes-on-a-computer-41637/
+- planning-notes · https://mixkit.co/free-stock-video/hands-of-a-programmer-working-on-a-desk-41652/
+- app-developer · https://mixkit.co/free-stock-video/engineer-programming-on-a-tablet-in-his-workshop-29992/
+  Each poster picture is a frame of its own clip. Readable code and maker names were softened.
+
+Glint AI screens, station pictures, logos and inspection close-ups belong to their owners and are not licensed for reuse.
+
+Pictures of people in workshops and offices, the turning enclosure and the inspection station sequence are computer generated.
+The people do not exist. They are not Electrotek staff or customers.
