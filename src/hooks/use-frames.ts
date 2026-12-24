@@ -36,7 +36,7 @@ export function useFrames(path: (i: number) => string, count: number, on: boolea
     if (!order.includes(count - 1)) order.push(count - 1);
     const next = async (): Promise<void> => {
       const k = order.shift(); if (k === undefined || stop.signal.aborted) return;
-      try { const r = await fetch(path(k), { signal: stop.signal }); if (r.ok) { files[k] = await r.blob(); got++; if (Math.abs(k - want) < 17) near(); ready.current?.(got); } } catch { /* the still behind the canvas stays */ }
+      try { const r = await fetch(path(k), { signal: stop.signal, priority: "low" }); if (r.ok) { files[k] = await r.blob(); got++; if (Math.abs(k - want) < 17) near(); ready.current?.(got); } } catch { /* the still behind the canvas stays */ }
       return next();
     };
     for (let i = 0; i < 6; i++) void next();
