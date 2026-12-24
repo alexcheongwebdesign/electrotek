@@ -2,7 +2,7 @@
 // Starts the built server, crawls every internal link from the home page, saves each page as
 // <path>.html and <path>/index.html, copies the public assets and writes 404.html. Run after `PAGES_BASE=/<repo>/ npm run build`.
 import { spawn } from "node:child_process";
-import { cp, mkdir, rm, writeFile } from "node:fs/promises";
+import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const BASE = (process.env.PAGES_BASE || "/").replace(/\/?$/, "/");
@@ -32,7 +32,9 @@ try {
   await cp(".output/public", OUT, { recursive: true });
 
   const seen = new Set();
-  const queue = [BASE];
+  // Every page is listed, so a direct address opens even when no page links to it.
+  const pages = JSON.parse(await readFile("scripts/pages.json", "utf8"));
+  const queue = pages.map((p) => BASE + p.slice(1));
   const failed = [];
   while (queue.length) {
     const url = queue.shift();

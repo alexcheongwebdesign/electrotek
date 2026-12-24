@@ -2,7 +2,7 @@ import { asset } from "@/lib/base";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { ChevronDown, ChevronLeft, ChevronRight, Menu, X } from "lucide-react";
 import { useRouterState } from "@tanstack/react-router";
-import { EMAIL, GLINT_PARTS, OFFERINGS, OFFICES, PHONE, PHONE_HREF, SUPPORT_SHORTCUT } from "@/lib/site";
+import { EMAIL, GLINT_PARTS, OFFERINGS, OFFICES, PHONE, PHONE_HREF, SUPPORT_SHORTCUT, isOpen } from "@/lib/site";
 import { Horizon } from "./Horizon";
 import { SLink } from "./SLink";
 import { foldClick } from "@/lib/fold";
@@ -154,7 +154,14 @@ export function Footer() {
   </footer>;
 }
 
+function InProgress() {
+  return <section className="wip on-dark-focus"><div className="page-grid"><h1 className="open-title">Web Coding In Progress</h1>
+    <div className="hero-buttons"><Btn href="/">Home</Btn><Btn href="/equipment-connectivity" variant="ghost">Equipment Connectivity</Btn><Btn href="/software-development-kits" variant="ghost">Cimetrix SDKs</Btn></div></div></section>;
+}
+
 export function Page({ children }: { children: ReactNode }) {
+  const open = useRouterState({ select: s => isOpen(s.location.pathname) });
+  if (!open) return <><Header /><main id="main" tabIndex={-1}><InProgress /></main><Footer /></>;
   return <><Header /><main id="main" tabIndex={-1}>{children}</main><Horizon /><Footer /></>;
 }
 
