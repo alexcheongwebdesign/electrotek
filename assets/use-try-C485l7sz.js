@@ -1,1 +1,0 @@
-import{M as e}from"./services-DRCyD9IA.js";function t(t){return e({select:e=>String(e.location.search.try??``).split(`,`).includes(t)})}export{t};
