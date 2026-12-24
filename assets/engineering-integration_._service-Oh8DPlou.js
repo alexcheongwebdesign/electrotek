@@ -1,1 +1,0 @@
-import{H as e,i as t}from"./services-DWqEpb1-.js";import{o as n}from"./index-Bl4290t5.js";import{i as r}from"./Shell-rWwnI-V0.js";import{t as i}from"./ServiceDetail-DGVhcUj5.js";var a=e(),o=function(){let e=t(`engineering`,n.useParams().service);return(0,a.jsx)(r,{children:e&&(0,a.jsx)(i,{s:e},e.id)})};export{o as component};

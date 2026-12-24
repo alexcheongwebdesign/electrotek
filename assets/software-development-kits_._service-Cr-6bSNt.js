@@ -1,0 +1,1 @@
+import{H as e,i as t}from"./services-bjpWbD0q.js";import{r as n}from"./index-C2Ya2Qih.js";import{i as r}from"./Shell-v2oCZOIS.js";import{t as i}from"./ServiceDetail-BzuD-0U6.js";var a=e(),o=function(){let e=t(`sdk`,n.useParams().service);return(0,a.jsx)(r,{children:e&&(0,a.jsx)(i,{s:e},e.id)})};export{o as component};
