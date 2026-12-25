@@ -1,0 +1,1 @@
+import{H as e,i as t}from"./services-KRC96Ggo.js";import{t as n}from"./index-KLcr6IFV.js";import{i as r}from"./Shell-CHHDFt0R.js";import{t as i}from"./ServiceDetail-Caqf1Etj.js";var a=e(),o=function(){let e=t(`nexus`,n.useParams().service);return(0,a.jsx)(r,{children:e&&(0,a.jsx)(i,{s:e},e.id)})};export{o as component};
