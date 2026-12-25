@@ -155,7 +155,7 @@ export function Footer() {
 }
 
 function InProgress() {
-  return <section className="wip on-dark-focus"><div className="page-grid"><h1 className="open-title">Web Coding In Progress</h1>
+  return <section className="wip on-dark-focus"><div className="page-grid"><h1 className="open-title">Alex is working on <span className="wip-end">it<i>.</i><i>.</i><i>.</i></span></h1>
     <div className="hero-buttons"><Btn href="/">Home</Btn><Btn href="/equipment-connectivity" variant="ghost">Equipment Connectivity</Btn><Btn href="/software-development-kits" variant="ghost">Cimetrix SDKs</Btn></div></div></section>;
 }
 

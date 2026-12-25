@@ -153,3 +153,6 @@ main { overflow-x: clip; }
 @media (max-width: 640px) { .layers-tks { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 14px 0 8px; } .tk { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; align-items: center; padding: 12px 14px; } .tk.is-on { transform: none; } .tk-link { height: 14px; } .tk + .tk .tk-link { height: 6px; } }
 
 /* The stand-in for pages that are not open yet */ .wip { display: grid; place-items: center; min-height: 68svh; padding: 72px 0; background: linear-gradient(135deg, #0F1B33, #06525A); color: #fff; text-align: center; } .wip .open-title { color: #fff; } .wip .hero-buttons { justify-content: center; margin-top: 28px; }
+.wip-end { white-space: nowrap; } .wip-end i { display: inline-block; font-style: normal; animation: wip-jump 1.5s ease-in-out infinite; } .wip-end i:nth-child(2) { animation-delay: .25s; } .wip-end i:nth-child(3) { animation-delay: .5s; }
+@keyframes wip-jump { 0%, 30%, 100% { transform: none; } 15% { transform: translateY(-.42em); } }
+@media (prefers-reduced-motion: reduce) { .wip-end i { animation: none; } }
