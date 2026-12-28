@@ -22,6 +22,10 @@ PAGES_BASE=/electrotek/ npm run build
 PAGES_BASE=/electrotek/ npm run export     # writes dist/
 ```
 
+## Vercel
+
+`vercel.json` holds the settings: Vercel builds the `main` branch and serves the finished pages in `dist/` from the root address.
+
 ## Good to know
 
 - Search engines are kept out (`NOINDEX` in `src/lib/site.ts` and `public/robots.txt`).

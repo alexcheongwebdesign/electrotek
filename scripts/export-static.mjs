@@ -1,6 +1,6 @@
-// Turns the built site (.output) into plain static files in dist/ for GitHub Pages.
+// Turns the built site (.output) into plain static files in dist/ for GitHub Pages and Vercel.
 // Starts the built server, crawls every internal link from the home page, saves each page as
-// <path>.html and <path>/index.html, copies the public assets and writes 404.html. Run after `PAGES_BASE=/<repo>/ npm run build`.
+// <path>.html and <path>/index.html, copies the public assets and writes 404.html. Run after `npm run build`, with the same PAGES_BASE (GitHub Pages only).
 import { spawn } from "node:child_process";
 import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -45,7 +45,7 @@ try {
     const html = await res.text();
     const rel = url.slice(BASE.length).replace(/\/$/, "");
     await save(rel ? `${rel}/index.html` : "index.html", html);
-    if (rel) await save(`${rel}.html`, html); // so /page opens without a redirect to /page/
+    if (rel && BASE !== "/") await save(`${rel}.html`, html); // GitHub Pages: so /page opens without a redirect to /page/
     for (const m of html.matchAll(/href="([^"#?]+)/g)) {
       let href = m[1];
       if (!href.startsWith(BASE) || /\.[a-z0-9]+$/i.test(href)) continue;
@@ -58,7 +58,11 @@ try {
   const notFound = await fetch(ORIGIN + BASE + "this-page-does-not-exist");
   await save("404.html", await notFound.text());
 
-  await writeFile(path.join(OUT, ".nojekyll"), "");
+  if (BASE !== "/") {
+    await writeFile(path.join(OUT, ".nojekyll"), "");
+    // The gh-pages branch is already finished, so Vercel should not try to build it.
+    await writeFile(path.join(OUT, "vercel.json"), JSON.stringify({ git: { deploymentEnabled: false } }));
+  }
 
   console.log(`Exported ${seen.size - failed.length} pages to ${OUT}/ (base ${BASE})`);
   if (failed.length) { console.error("Failed:\n" + failed.join("\n")); process.exitCode = 1; }
