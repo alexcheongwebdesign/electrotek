@@ -1,1 +1,0 @@
-import{N as e}from"./services-KRC96Ggo.js";function t(t){return e({select:e=>String(e.location.search.try??``).split(`,`).includes(t)})}export{t};
