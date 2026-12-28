@@ -14,7 +14,7 @@ export const WEB3FORMS_KEY = "";
 
 /** While true, every page not listed in OPEN_PAGES shows "Alex is working on it...". Set to false to open them all. */
 export const IN_PROGRESS = true;
-const OPEN_PAGES = ["/", "/equipment-connectivity", "/software-development-kits"];
+const OPEN_PAGES = ["/", "/glint", "/equipment-connectivity", "/software-development-kits"];
 export const isOpen = (path: string) => !IN_PROGRESS || OPEN_PAGES.includes(path.replace(/(.)\/$/, "$1"));
 
 export const EMAIL = "info@electrotek.io";
