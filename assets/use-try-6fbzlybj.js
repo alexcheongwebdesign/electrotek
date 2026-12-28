@@ -1,0 +1,1 @@
+import{N as e}from"./services-KuENRKEO.js";function t(t){return e({select:e=>String(e.location.search.try??``).split(`,`).includes(t)})}export{t};
