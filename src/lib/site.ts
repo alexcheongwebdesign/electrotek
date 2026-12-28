@@ -12,8 +12,8 @@ export const NOINDEX = true;
  */
 export const WEB3FORMS_KEY = "";
 
-/** While true, every page not listed in OPEN_PAGES shows "Alex is working on it...". It is off now, so all pages are open. */
-export const IN_PROGRESS = false;
+/** While true, every page not listed in OPEN_PAGES shows "Alex is working on it...". Set to false to open them all. */
+export const IN_PROGRESS = true;
 const OPEN_PAGES = ["/", "/equipment-connectivity", "/software-development-kits"];
 export const isOpen = (path: string) => !IN_PROGRESS || OPEN_PAGES.includes(path.replace(/(.)\/$/, "$1"));
 
